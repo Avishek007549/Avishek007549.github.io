@@ -1,28 +1,21 @@
-# Avishek Kumar Dev — Portfolio
+# Avishek Dev — Portfolio
 
-A responsive personal developer portfolio built with HTML, CSS and vanilla JavaScript.
+A responsive, static personal portfolio built with HTML, CSS and JavaScript. It is ready for GitHub Pages.
 
 ## Run locally
 Open `index.html` in a browser, or use the VS Code Live Server extension.
 
-## Publish at https://avishek007549.github.io/
-1. Sign in to GitHub as `Avishek007549`.
-2. Open or create the repository named **Avishek007549.github.io**.
-3. Upload the contents of this folder to the repository root (not the enclosing folder).
-4. In **Settings → Pages**, select **Deploy from a branch**, branch **main**, folder **/(root)**, then Save.
-5. Wait for the GitHub Pages deployment to finish. GitHub notes that publishing can take up to 10 minutes.
+## Publish with GitHub Pages
+1. Upload all files and folders in this project to the root of `Avishek007549.github.io`.
+2. On GitHub, open **Settings → Pages**.
+3. Under **Build and deployment**, select **Deploy from a branch**.
+4. Choose branch `main` and folder `/ (root)`, then Save.
+5. Wait for GitHub Pages to finish deploying. Your site should be at `https://avishek007549.github.io/`.
 
-Official guide: https://docs.github.com/en/pages/quickstart
+## Personalize before publishing
+- Replace `YOUR_EMAIL@gmail.com` in `index.html` with your real contact email.
+- Replace the `AD` profile placeholder with your photo. Save the image as `assets/profile.jpg`, then replace the `.avatar-placeholder` block with an image element and style it in `style.css`.
+- Update project links in `index.html` to point to the exact repositories.
+- Review your education and skill details for accuracy.
 
-## Personal details to review
-- Confirm your current semester and institution wording.
-- Add a professional email address and LinkedIn URL if you want them public.
-- Add a PDF resume after reviewing it for private information.
-- Add repository links for projects when their source code is public.
-- Project descriptions distinguish work in progress from completed work.
-
-## Files
-- `index.html` — page structure and portfolio content
-- `style.css` — responsive styling and themes
-- `script.js` — mobile menu, theme switcher and reveal animations
-- `assets/avishek-profile.webp` — optimized copy of the supplied portrait
+No backend or server is required; the site is static and works on GitHub Pages.
